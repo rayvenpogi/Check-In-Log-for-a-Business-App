@@ -32,7 +32,7 @@ class _AddCheckInScreenState extends State<AddCheckInScreen> {
   Widget build(BuildContext context) {
     final now = DateTime.now();
     final proofLabel =
-        'Proof: YourName-Clinic-${now.month.toString().padLeft(2, '0')}${now.day.toString().padLeft(2, '0')}';
+        'Proof: Olivera-Clinic-${now.month.toString().padLeft(2, '0')}${now.day.toString().padLeft(2, '0')}';
 
     return Scaffold(
       appBar: AppBar(title: const Text('Add Check-In')),
@@ -295,7 +295,7 @@ class _AddCheckInScreenState extends State<AddCheckInScreen> {
     try {
       final now = DateTime.now();
       final proofLabel =
-          'YourName-Clinic-${now.month.toString().padLeft(2, '0')}${now.day.toString().padLeft(2, '0')}';
+          'Olivera-Clinic-${now.month.toString().padLeft(2, '0')}${now.day.toString().padLeft(2, '0')}';
 
       final photoBase64 = _firebaseService.convertImageToBase64(selectedImage!);
 
@@ -306,7 +306,7 @@ class _AddCheckInScreenState extends State<AddCheckInScreen> {
         photoUrl: photoBase64,
         lat: latitude!,
         lng: longitude!,
-        createdBy: 'YourName',
+        createdBy: 'Olivera',
         queueStatus: queueStatusController.text,
         patientType: patientTypeController.text,
         proofLabel: proofLabel,
